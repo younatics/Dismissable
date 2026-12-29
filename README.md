@@ -1,7 +1,6 @@
 # Dismissable
 [![Swift Package Manager](https://img.shields.io/badge/Swift_Package_Manager-compatible-brightgreen.svg?style=flat)](https://github.com/younatics/Dismissable/blob/master/Package.swift)
-[![CocoaPods](https://img.shields.io/cocoapods/v/Dismissable.svg?style=flat)](https://cocoapods.org/pods/Dismissable)
-[![Platform](https://img.shields.io/badge/platform-iOS%2013.0%2B-blue.svg?style=flat)](https://github.com/younatics/Dismissable/blob/master/Package.swift)
+[![Platform](https://img.shields.io/badge/platform-iOS%2015.0%2B-blue.svg?style=flat)](https://github.com/younatics/Dismissable/blob/master/Package.swift)
 [![Swift 6.0](https://img.shields.io/badge/Swift-6.0-orange.svg?style=flat)](https://www.swift.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat)](https://github.com/younatics/Dismissable/blob/master/LICENSE)
 
@@ -12,7 +11,7 @@
 
 ## Requirements
 
-`Dismissable` requires iOS 15.0 or later and Swift 6.0 with Swift tools version 6.0. Supports Swift Package Manager and CocoaPods.
+`Dismissable` requires iOS 15.0 or later and Swift 6.0 with Swift tools version 6.0. Install it with Swift Package Manager.
 
 ## Installation
 
@@ -30,15 +29,6 @@ Or add it to your `Package.swift`:
 dependencies: [
     .package(url: "https://github.com/younatics/Dismissable.git", from: "2.0.0")
 ]
-```
-
-### CocoaPods
-
-Dismissable is available through [CocoaPods](https://cocoapods.org). To install
-it, simply add the following line to your Podfile:
-
-```ruby
-pod 'Dismissable', '2.0.0'
 ```
 
 ## Usage
